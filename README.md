@@ -11,6 +11,8 @@
 
 Arquivos de apoio das aulas e palestras do Joviano Silveira: as bases de dados e as imagens que aparecem na tela, para você baixar e acompanhar.
 
+Faz parte do [ia-projetos](https://github.com/jovianosilveira/ia-projetos), o índice dos projetos abertos do Joviano Silveira.
+
 ## O que tem aqui
 
 | Pasta | O que é |
