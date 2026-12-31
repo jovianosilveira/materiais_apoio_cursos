@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="capa.jpg" alt="Materiais de apoio: as bases de dados e as imagens das aulas e palestras do Joviano Silveira">
+</p>
+
 # Materiais de apoio dos cursos
 
 [![](https://img.shields.io/badge/Autor-Joviano_Silveira-red.svg)](https://www.joviano.com/)
@@ -53,3 +57,7 @@ Trabalha com dados de contabilidade desde 2006, entre indústria, auditoria e co
 [![](https://img.shields.io/badge/TikTok-black.svg)](https://www.tiktok.com/@jovi.silveira)
 
 <br clear="left">
+
+## Licença
+
+Código aberto, sob a [licença MIT](LICENSE): pode usar, copiar, mudar e distribuir, inclusive em projeto comercial, desde que mantenha o aviso de autoria. A licença vale para os arquivos feitos para as aulas; as bases de dados de terceiros seguem os termos de quem as publicou.
